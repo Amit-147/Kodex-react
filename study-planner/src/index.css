@@ -1,0 +1,27 @@
+@import "tailwindcss";
+
+@theme {
+  --color-deep-dark: #0f172a;
+  --color-light-dark: #1e293b;
+}
+
+@layer base {
+  body {
+    @apply bg-deep-dark text-slate-100 min-h-screen antialiased;
+  }
+}
+
+@utility animate-fade-in-down {
+  animation: fadeInDown 0.8s ease-out;
+}
+
+@keyframes fadeInDown {
+  from {
+    opacity: 0;
+    transform: translateY(-30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
